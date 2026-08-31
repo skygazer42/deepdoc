@@ -1,9 +1,6 @@
 <p align="center">
   <img src="docs/assets/deepdoc-readme-banner.png" alt="DeepDoc — document parsing for RAG" width="100%">
 </p>
-
-<h1 align="center">DeepDoc</h1>
-
 <p align="center">
   <strong>面向 RAG 的文档解析与结构化提取工具</strong><br>
   简单文档保持快速，复杂结构按需识别。
